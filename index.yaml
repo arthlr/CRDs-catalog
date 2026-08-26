@@ -3913,6 +3913,123 @@ controlplane.cluster.x-k8s.io:
     filename: controlplane.cluster.x-k8s.io/k0scontrolplane_v1beta1.json
     kind: K0sControlPlane
     name: k0scontrolplane_v1beta1
+coralogix.com:
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/aievaluation_v1alpha1.json
+    kind: AIEvaluation
+    name: aievaluation_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/customrole_v1alpha1.json
+    kind: CustomRole
+    name: customrole_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/preset_v1alpha1.json
+    kind: Preset
+    name: preset_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/rulegroup_v1alpha1.json
+    kind: RuleGroup
+    name: rulegroup_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/view_v1alpha1.json
+    kind: View
+    name: view_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/integration_v1alpha1.json
+    kind: Integration
+    name: integration_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/aicustomevaluation_v1alpha1.json
+    kind: AICustomEvaluation
+    name: aicustomevaluation_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/dashboardsfolder_v1alpha1.json
+    kind: DashboardsFolder
+    name: dashboardsfolder_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/archivelogstarget_v1alpha1.json
+    kind: ArchiveLogsTarget
+    name: archivelogstarget_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/connector_v1alpha1.json
+    kind: Connector
+    name: connector_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/tcotracespolicies_v1alpha1.json
+    kind: TCOTracesPolicies
+    name: tcotracespolicies_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/dashboard_v1alpha1.json
+    kind: Dashboard
+    name: dashboard_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/apikey_v1alpha1.json
+    kind: ApiKey
+    name: apikey_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/group_v1alpha1.json
+    kind: Group
+    name: group_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/customenrichment_v1alpha1.json
+    kind: CustomEnrichment
+    name: customenrichment_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/events2metric_v1alpha1.json
+    kind: events2metric
+    name: events2metric_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/archivemetricstarget_v1alpha1.json
+    kind: archivemetricstarget
+    name: archivemetricstarget_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/viewfolder_v1alpha1.json
+    kind: ViewFolder
+    name: viewfolder_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/alertscheduler_v1alpha1.json
+    kind: AlertScheduler
+    name: alertscheduler_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/slo_v1alpha1.json
+    kind: SLO
+    name: slo_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/tcologspolicies_v1alpha1.json
+    kind: TCOLogsPolicies
+    name: tcologspolicies_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/outboundwebhook_v1alpha1.json
+    kind: OutboundWebhook
+    name: outboundwebhook_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/globalrouter_v1alpha1.json
+    kind: GlobalRouter
+    name: globalrouter_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/recordingrulegroupset_v1alpha1.json
+    kind: RecordingRuleGroupSet
+    name: recordingrulegroupset_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/enrichment_v1alpha1.json
+    kind: Enrichment
+    name: enrichment_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/quotaallocationruleset_v1alpha1.json
+    kind: QuotaAllocationRuleSet
+    name: quotaallocationruleset_v1alpha1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/ipaccess_v1alpha1.json
+    kind: IPAccess
+    name: ipaccess_v1alpha1
+  - apiVersion: coralogix.com/v1beta1
+    filename: coralogix.com/alert_v1beta1.json
+    kind: Alert
+    name: alert_v1beta1
+  - apiVersion: coralogix.com/v1alpha1
+    filename: coralogix.com/scope_v1alpha1.json
+    kind: Scope
+    name: scope_v1alpha1
 core.cnrm.cloud.google.com:
   - apiVersion: core.cnrm.cloud.google.com/v1beta1
     filename: core.cnrm.cloud.google.com/configconnector_v1beta1.json
@@ -4758,6 +4875,11 @@ druid.apache.org:
     filename: druid.apache.org/druidingestion_v1alpha1.json
     kind: druidingestion
     name: druidingestion_v1alpha1
+dsql.services.k8s.aws:
+  - apiVersion: dsql.services.k8s.aws/v1alpha1
+    filename: dsql.services.k8s.aws/cluster_v1alpha1.json
+    kind: Cluster
+    name: cluster_v1alpha1
 dynamodb.services.k8s.aws:
   - apiVersion: dynamodb.services.k8s.aws/v1alpha1
     filename: dynamodb.services.k8s.aws/backup_v1alpha1.json
@@ -5747,6 +5869,80 @@ ec2.services.k8s.aws:
     filename: ec2.services.k8s.aws/vpcendpointserviceconfiguration_v1alpha1.json
     kind: VPCEndpointServiceConfiguration
     name: vpcendpointserviceconfiguration_v1alpha1
+ecr.aws.m.upbound.io:
+  - apiVersion: ecr.aws.m.upbound.io/v1beta1
+    filename: ecr.aws.m.upbound.io/lifecyclepolicy_v1beta1.json
+    kind: LifecyclePolicy
+    name: lifecyclepolicy_v1beta1
+  - apiVersion: ecr.aws.m.upbound.io/v1beta1
+    filename: ecr.aws.m.upbound.io/replicationconfiguration_v1beta1.json
+    kind: ReplicationConfiguration
+    name: replicationconfiguration_v1beta1
+  - apiVersion: ecr.aws.m.upbound.io/v1beta1
+    filename: ecr.aws.m.upbound.io/registryscanningconfiguration_v1beta1.json
+    kind: RegistryScanningConfiguration
+    name: registryscanningconfiguration_v1beta1
+  - apiVersion: ecr.aws.m.upbound.io/v1beta1
+    filename: ecr.aws.m.upbound.io/repository_v1beta1.json
+    kind: Repository
+    name: repository_v1beta1
+  - apiVersion: ecr.aws.m.upbound.io/v1beta1
+    filename: ecr.aws.m.upbound.io/pullthroughcacherule_v1beta1.json
+    kind: PullThroughCacheRule
+    name: pullthroughcacherule_v1beta1
+  - apiVersion: ecr.aws.m.upbound.io/v1beta1
+    filename: ecr.aws.m.upbound.io/repositorypolicy_v1beta1.json
+    kind: RepositoryPolicy
+    name: repositorypolicy_v1beta1
+  - apiVersion: ecr.aws.m.upbound.io/v1beta1
+    filename: ecr.aws.m.upbound.io/repositorycreationtemplate_v1beta1.json
+    kind: RepositoryCreationTemplate
+    name: repositorycreationtemplate_v1beta1
+  - apiVersion: ecr.aws.m.upbound.io/v1beta1
+    filename: ecr.aws.m.upbound.io/registrypolicy_v1beta1.json
+    kind: RegistryPolicy
+    name: registrypolicy_v1beta1
+ecr.aws.upbound.io:
+  - apiVersion: ecr.aws.upbound.io/v1beta1
+    filename: ecr.aws.upbound.io/lifecyclepolicy_v1beta1.json
+    kind: LifecyclePolicy
+    name: lifecyclepolicy_v1beta1
+  - apiVersion: ecr.aws.upbound.io/v1beta1
+    filename: ecr.aws.upbound.io/replicationconfiguration_v1beta1.json
+    kind: ReplicationConfiguration
+    name: replicationconfiguration_v1beta1
+  - apiVersion: ecr.aws.upbound.io/v1beta1
+    filename: ecr.aws.upbound.io/registryscanningconfiguration_v1beta1.json
+    kind: RegistryScanningConfiguration
+    name: registryscanningconfiguration_v1beta1
+  - apiVersion: ecr.aws.upbound.io/v1beta1
+    filename: ecr.aws.upbound.io/repository_v1beta1.json
+    kind: Repository
+    name: repository_v1beta1
+  - apiVersion: ecr.aws.upbound.io/v1beta1
+    filename: ecr.aws.upbound.io/pullthroughcacherule_v1beta1.json
+    kind: PullThroughCacheRule
+    name: pullthroughcacherule_v1beta1
+  - apiVersion: ecr.aws.upbound.io/v1beta1
+    filename: ecr.aws.upbound.io/repositorypolicy_v1beta1.json
+    kind: RepositoryPolicy
+    name: repositorypolicy_v1beta1
+  - apiVersion: ecr.aws.upbound.io/v1beta2
+    filename: ecr.aws.upbound.io/replicationconfiguration_v1beta2.json
+    kind: ReplicationConfiguration
+    name: replicationconfiguration_v1beta2
+  - apiVersion: ecr.aws.upbound.io/v1beta1
+    filename: ecr.aws.upbound.io/repositorycreationtemplate_v1beta1.json
+    kind: RepositoryCreationTemplate
+    name: repositorycreationtemplate_v1beta1
+  - apiVersion: ecr.aws.upbound.io/v1beta1
+    filename: ecr.aws.upbound.io/registrypolicy_v1beta1.json
+    kind: RegistryPolicy
+    name: registrypolicy_v1beta1
+  - apiVersion: ecr.aws.upbound.io/v1beta2
+    filename: ecr.aws.upbound.io/repository_v1beta2.json
+    kind: Repository
+    name: repository_v1beta2
 ecr.services.k8s.aws:
   - apiVersion: ecr.services.k8s.aws/v1alpha1
     filename: ecr.services.k8s.aws/repository_v1alpha1.json
@@ -6840,6 +7036,18 @@ gateway.k8s.aws:
     filename: gateway.k8s.aws/loadbalancerconfiguration_v1beta1.json
     kind: LoadBalancerConfiguration
     name: loadbalancerconfiguration_v1beta1
+  - apiVersion: gateway.k8s.aws/v1
+    filename: gateway.k8s.aws/targetgroupconfiguration_v1.json
+    kind: TargetGroupConfiguration
+    name: targetgroupconfiguration_v1
+  - apiVersion: gateway.k8s.aws/v1
+    filename: gateway.k8s.aws/listenerruleconfiguration_v1.json
+    kind: ListenerRuleConfiguration
+    name: listenerruleconfiguration_v1
+  - apiVersion: gateway.k8s.aws/v1
+    filename: gateway.k8s.aws/loadbalancerconfiguration_v1.json
+    kind: LoadBalancerConfiguration
+    name: loadbalancerconfiguration_v1
 gateway.kgateway.dev:
   - apiVersion: gateway.kgateway.dev/v1alpha1
     filename: gateway.kgateway.dev/directresponse_v1alpha1.json
@@ -6954,6 +7162,14 @@ gateway.networking.k8s.io:
     filename: gateway.networking.k8s.io/tlsroute_v1.json
     kind: TLSRoute
     name: tlsroute_v1
+  - apiVersion: gateway.networking.k8s.io/v1
+    filename: gateway.networking.k8s.io/tcproute_v1.json
+    kind: TCPRoute
+    name: tcproute_v1
+  - apiVersion: gateway.networking.k8s.io/v1
+    filename: gateway.networking.k8s.io/udproute_v1.json
+    kind: UDPRoute
+    name: udproute_v1
 gateway.networking.x-k8s.io:
   - apiVersion: gateway.networking.x-k8s.io/v1alpha1
     filename: gateway.networking.x-k8s.io/xlistenerset_v1alpha1.json
@@ -6967,6 +7183,10 @@ gateway.networking.x-k8s.io:
     filename: gateway.networking.x-k8s.io/xmesh_v1alpha1.json
     kind: XMesh
     name: xmesh_v1alpha1
+  - apiVersion: gateway.networking.x-k8s.io/v1alpha1
+    filename: gateway.networking.x-k8s.io/xbackend_v1alpha1.json
+    kind: XBackend
+    name: xbackend_v1alpha1
 gateway.nginx.org:
   - apiVersion: gateway.nginx.org/v1alpha1
     filename: gateway.nginx.org/observabilitypolicy_v1alpha1.json
@@ -7468,6 +7688,42 @@ groupsnapshot.storage.k8s.io:
     filename: groupsnapshot.storage.k8s.io/volumegroupsnapshotcontent_v1beta1.json
     kind: VolumeGroupSnapshotContent
     name: volumegroupsnapshotcontent_v1beta1
+  - apiVersion: groupsnapshot.storage.k8s.io/v1alpha1
+    filename: groupsnapshot.storage.k8s.io/volumegroupsnapshot_v1alpha1.json
+    kind: VolumeGroupSnapshot
+    name: volumegroupsnapshot_v1alpha1
+  - apiVersion: groupsnapshot.storage.k8s.io/v1beta2
+    filename: groupsnapshot.storage.k8s.io/volumegroupsnapshotclass_v1beta2.json
+    kind: VolumeGroupSnapshotClass
+    name: volumegroupsnapshotclass_v1beta2
+  - apiVersion: groupsnapshot.storage.k8s.io/v1alpha1
+    filename: groupsnapshot.storage.k8s.io/volumegroupsnapshotclass_v1alpha1.json
+    kind: VolumeGroupSnapshotClass
+    name: volumegroupsnapshotclass_v1alpha1
+  - apiVersion: groupsnapshot.storage.k8s.io/v1
+    filename: groupsnapshot.storage.k8s.io/volumegroupsnapshotclass_v1.json
+    kind: VolumeGroupSnapshotClass
+    name: volumegroupsnapshotclass_v1
+  - apiVersion: groupsnapshot.storage.k8s.io/v1
+    filename: groupsnapshot.storage.k8s.io/volumegroupsnapshotcontent_v1.json
+    kind: VolumeGroupSnapshotContent
+    name: volumegroupsnapshotcontent_v1
+  - apiVersion: groupsnapshot.storage.k8s.io/v1beta2
+    filename: groupsnapshot.storage.k8s.io/volumegroupsnapshot_v1beta2.json
+    kind: VolumeGroupSnapshot
+    name: volumegroupsnapshot_v1beta2
+  - apiVersion: groupsnapshot.storage.k8s.io/v1beta2
+    filename: groupsnapshot.storage.k8s.io/volumegroupsnapshotcontent_v1beta2.json
+    kind: VolumeGroupSnapshotContent
+    name: volumegroupsnapshotcontent_v1beta2
+  - apiVersion: groupsnapshot.storage.k8s.io/v1
+    filename: groupsnapshot.storage.k8s.io/volumegroupsnapshot_v1.json
+    kind: VolumeGroupSnapshot
+    name: volumegroupsnapshot_v1
+  - apiVersion: groupsnapshot.storage.k8s.io/v1alpha1
+    filename: groupsnapshot.storage.k8s.io/volumegroupsnapshotcontent_v1alpha1.json
+    kind: VolumeGroupSnapshotContent
+    name: volumegroupsnapshotcontent_v1alpha1
 healthcare.cnrm.cloud.google.com:
   - apiVersion: healthcare.cnrm.cloud.google.com/v1alpha1
     filename: healthcare.cnrm.cloud.google.com/healthcaredataset_v1alpha1.json
@@ -8733,6 +8989,38 @@ infrastructure.cluster.x-k8s.io:
     filename: infrastructure.cluster.x-k8s.io/vspherecluster_v1beta1.json
     kind: VSphereCluster
     name: vspherecluster_v1beta1
+  - apiVersion: infrastructure.cluster.x-k8s.io/v1alpha2
+    filename: infrastructure.cluster.x-k8s.io/proxmoxcluster_v1alpha2.json
+    kind: ProxmoxCluster
+    name: proxmoxcluster_v1alpha2
+  - apiVersion: infrastructure.cluster.x-k8s.io/v1alpha1
+    filename: infrastructure.cluster.x-k8s.io/proxmoxmachinetemplate_v1alpha1.json
+    kind: ProxmoxMachineTemplate
+    name: proxmoxmachinetemplate_v1alpha1
+  - apiVersion: infrastructure.cluster.x-k8s.io/v1alpha2
+    filename: infrastructure.cluster.x-k8s.io/proxmoxclustertemplate_v1alpha2.json
+    kind: ProxmoxClusterTemplate
+    name: proxmoxclustertemplate_v1alpha2
+  - apiVersion: infrastructure.cluster.x-k8s.io/v1alpha2
+    filename: infrastructure.cluster.x-k8s.io/proxmoxmachine_v1alpha2.json
+    kind: ProxmoxMachine
+    name: proxmoxmachine_v1alpha2
+  - apiVersion: infrastructure.cluster.x-k8s.io/v1alpha1
+    filename: infrastructure.cluster.x-k8s.io/proxmoxmachine_v1alpha1.json
+    kind: ProxmoxMachine
+    name: proxmoxmachine_v1alpha1
+  - apiVersion: infrastructure.cluster.x-k8s.io/v1alpha1
+    filename: infrastructure.cluster.x-k8s.io/proxmoxclustertemplate_v1alpha1.json
+    kind: ProxmoxClusterTemplate
+    name: proxmoxclustertemplate_v1alpha1
+  - apiVersion: infrastructure.cluster.x-k8s.io/v1alpha2
+    filename: infrastructure.cluster.x-k8s.io/proxmoxmachinetemplate_v1alpha2.json
+    kind: ProxmoxMachineTemplate
+    name: proxmoxmachinetemplate_v1alpha2
+  - apiVersion: infrastructure.cluster.x-k8s.io/v1alpha1
+    filename: infrastructure.cluster.x-k8s.io/proxmoxcluster_v1alpha1.json
+    kind: ProxmoxCluster
+    name: proxmoxcluster_v1alpha1
 ingress.oraclecloud.com:
   - apiVersion: ingress.oraclecloud.com/v1beta1
     filename: ingress.oraclecloud.com/ingressclassparameters_v1beta1.json
@@ -8882,6 +9170,14 @@ ipam.cluster.x-k8s.io:
     filename: ipam.cluster.x-k8s.io/globalinclusterippool_v1alpha2.json
     kind: GlobalInClusterIPPool
     name: globalinclusterippool_v1alpha2
+  - apiVersion: ipam.cluster.x-k8s.io/v1alpha2
+    filename: ipam.cluster.x-k8s.io/inclusterprefixpool_v1alpha2.json
+    kind: InClusterPrefixPool
+    name: inclusterprefixpool_v1alpha2
+  - apiVersion: ipam.cluster.x-k8s.io/v1alpha2
+    filename: ipam.cluster.x-k8s.io/globalinclusterprefixpool_v1alpha2.json
+    kind: GlobalInClusterPrefixPool
+    name: globalinclusterprefixpool_v1alpha2
 isindir.github.com:
   - apiVersion: isindir.github.com/v1alpha3
     filename: isindir.github.com/sopssecret_v1alpha3.json
@@ -9676,6 +9972,71 @@ kueue.x-k8s.io:
     filename: kueue.x-k8s.io/workloadpriorityclass_v1beta1.json
     kind: WorkloadPriorityClass
     name: workloadpriorityclass_v1beta1
+  - apiVersion: kueue.x-k8s.io/v1beta2
+    filename: kueue.x-k8s.io/resourceflavor_v1beta2.json
+    kind: ResourceFlavor
+    name: resourceflavor_v1beta2
+  - apiVersion: kueue.x-k8s.io/v1beta2
+    filename: kueue.x-k8s.io/multikueuecluster_v1beta2.json
+    kind: MultiKueueCluster
+    name: multikueuecluster_v1beta2
+  - apiVersion: kueue.x-k8s.io/v1beta2
+    filename: kueue.x-k8s.io/workloadpriorityclass_v1beta2.json
+    kind: WorkloadPriorityClass
+    name: workloadpriorityclass_v1beta2
+  - apiVersion: kueue.x-k8s.io/v1beta2
+    filename: kueue.x-k8s.io/topology_v1beta2.json
+    kind: Topology
+    name: topology_v1beta2
+  - apiVersion: kueue.x-k8s.io/v1beta2
+    filename: kueue.x-k8s.io/multikueueconfig_v1beta2.json
+    kind: MultiKueueConfig
+    name: multikueueconfig_v1beta2
+  - apiVersion: kueue.x-k8s.io/v1beta2
+    filename: kueue.x-k8s.io/cohort_v1beta2.json
+    kind: Cohort
+    name: cohort_v1beta2
+  - apiVersion: kueue.x-k8s.io/v1beta2
+    filename: kueue.x-k8s.io/workload_v1beta2.json
+    kind: Workload
+    name: workload_v1beta2
+  - apiVersion: kueue.x-k8s.io/v1beta2
+    filename: kueue.x-k8s.io/clusterqueue_v1beta2.json
+    kind: ClusterQueue
+    name: clusterqueue_v1beta2
+  - apiVersion: kueue.x-k8s.io/v1beta2
+    filename: kueue.x-k8s.io/localqueue_v1beta2.json
+    kind: LocalQueue
+    name: localqueue_v1beta2
+  - apiVersion: kueue.x-k8s.io/v1beta2
+    filename: kueue.x-k8s.io/admissioncheck_v1beta2.json
+    kind: AdmissionCheck
+    name: admissioncheck_v1beta2
+  - apiVersion: kueue.x-k8s.io/v1beta1
+    filename: kueue.x-k8s.io/cohort_v1beta1.json
+    kind: Cohort
+    name: cohort_v1beta1
+  - apiVersion: kueue.x-k8s.io/v1beta2
+    filename: kueue.x-k8s.io/provisioningrequestconfig_v1beta2.json
+    kind: ProvisioningRequestConfig
+    name: provisioningrequestconfig_v1beta2
+  - apiVersion: kueue.x-k8s.io/v1beta1
+    filename: kueue.x-k8s.io/topology_v1beta1.json
+    kind: Topology
+    name: topology_v1beta1
+kusto.azure.com:
+  - apiVersion: kusto.azure.com/v1api20230815
+    filename: kusto.azure.com/dataconnection_v1api20230815.json
+    kind: dataConnection
+    name: dataconnection_v1api20230815
+  - apiVersion: kusto.azure.com/v1api20230815
+    filename: kusto.azure.com/database_v1api20230815.json
+    kind: database
+    name: database_v1api20230815
+  - apiVersion: kusto.azure.com/v1api20230815
+    filename: kusto.azure.com/cluster_v1api20230815.json
+    kind: cluster
+    name: cluster_v1api20230815
 kustomize.config.k8s.io:
   - apiVersion: kustomize.config.k8s.io/v1alpha1
     filename: kustomize.config.k8s.io/component_v1alpha1.json
@@ -9741,19 +10102,6 @@ kustomize.config.k8s.io:
     filename: kueue.x-k8s.io/cohort_v1beta1.json
     kind: Cohort
     name: cohort_v1beta1
-kusto.azure.com:
-  - apiVersion: kusto.azure.com/v1api20230815
-    filename: kusto.azure.com/dataconnection_v1api20230815.json
-    kind: dataConnection
-    name: dataconnection_v1api20230815
-  - apiVersion: kusto.azure.com/v1api20230815
-    filename: kusto.azure.com/database_v1api20230815.json
-    kind: database
-    name: database_v1api20230815
-  - apiVersion: kusto.azure.com/v1api20230815
-    filename: kusto.azure.com/cluster_v1api20230815.json
-    kind: cluster
-    name: cluster_v1api20230815
 kustomize.toolkit.fluxcd.io:
   - apiVersion: kustomize.toolkit.fluxcd.io/v1beta1
     filename: kustomize.toolkit.fluxcd.io/kustomization_v1beta1.json
@@ -12515,10 +12863,6 @@ platform.confluent.io:
     kind: schemaimporter
     name: schemaimporter_v1beta1
   - apiVersion: platform.confluent.io/v1beta1
-    filename: platform.confluent.io/referencegrant_v1beta1.json
-    kind: ReferenceGrant
-    name: referencegrant_v1beta1
-  - apiVersion: platform.confluent.io/v1beta1
     filename: platform.confluent.io/gateway_v1beta1.json
     kind: gateway
     name: gateway_v1beta1
@@ -12526,6 +12870,46 @@ platform.confluent.io:
     filename: platform.confluent.io/flinkapplication_v1beta1.json
     kind: flinkapplication
     name: flinkapplication_v1beta1
+  - apiVersion: platform.confluent.io/v1beta1
+    filename: platform.confluent.io/flinkstatesnapshot_v1beta1.json
+    kind: flinkstatesnapshot
+    name: flinkstatesnapshot_v1beta1
+  - apiVersion: platform.confluent.io/v1beta1
+    filename: platform.confluent.io/flinkbluegreendeployment_v1beta1.json
+    kind: flinkbluegreendeployment
+    name: flinkbluegreendeployment_v1beta1
+  - apiVersion: platform.confluent.io/v1beta1
+    filename: platform.confluent.io/flinkkafkadatabase_v1beta1.json
+    kind: flinkkafkadatabase
+    name: flinkkafkadatabase_v1beta1
+  - apiVersion: platform.confluent.io/v1beta1
+    filename: platform.confluent.io/flinksessionjob_v1beta1.json
+    kind: flinksessionjob
+    name: flinksessionjob_v1beta1
+  - apiVersion: platform.confluent.io/v1beta1
+    filename: platform.confluent.io/flinkdeployment_v1beta1.json
+    kind: flinkdeployment
+    name: flinkdeployment_v1beta1
+  - apiVersion: platform.confluent.io/v1beta1
+    filename: platform.confluent.io/flinkenvironmentsecretmapping_v1beta1.json
+    kind: flinkenvironmentsecretmapping
+    name: flinkenvironmentsecretmapping_v1beta1
+  - apiVersion: platform.confluent.io/v1beta1
+    filename: platform.confluent.io/flinkcomputepool_v1beta1.json
+    kind: flinkcomputepool
+    name: flinkcomputepool_v1beta1
+  - apiVersion: platform.confluent.io/v1beta1
+    filename: platform.confluent.io/flinkstatement_v1beta1.json
+    kind: flinkstatement
+    name: flinkstatement_v1beta1
+  - apiVersion: platform.confluent.io/v1beta1
+    filename: platform.confluent.io/flinksecret_v1beta1.json
+    kind: flinksecret
+    name: flinksecret_v1beta1
+  - apiVersion: platform.confluent.io/v1beta1
+    filename: platform.confluent.io/flinkkafkacatalog_v1beta1.json
+    kind: flinkkafkacatalog
+    name: flinkkafkacatalog_v1beta1
 policies.kyverno.io:
   - apiVersion: policies.kyverno.io/v1alpha1
     filename: policies.kyverno.io/generatingpolicy_v1alpha1.json
@@ -12801,6 +13185,10 @@ postgresql.cnpg.io:
     filename: postgresql.cnpg.io/failoverquorum_v1.json
     kind: FailoverQuorum
     name: failoverquorum_v1
+  - apiVersion: postgresql.cnpg.io/v1
+    filename: postgresql.cnpg.io/databaserole_v1.json
+    kind: DatabaseRole
+    name: databaserole_v1
 privateca.cnrm.cloud.google.com:
   - apiVersion: privateca.cnrm.cloud.google.com/v1beta1
     filename: privateca.cnrm.cloud.google.com/privatecacertificate_v1beta1.json
@@ -14176,6 +14564,54 @@ seaweed.seaweedfs.com:
     filename: seaweed.seaweedfs.com/seaweed_v1.json
     kind: seaweed
     name: seaweed_v1
+  - apiVersion: seaweed.seaweedfs.com/v1
+    filename: seaweed.seaweedfs.com/resourcereferencegrant_v1.json
+    kind: resourcereferencegrant
+    name: resourcereferencegrant_v1
+  - apiVersion: seaweed.seaweedfs.com/v1
+    filename: seaweed.seaweedfs.com/s3credentials_v1.json
+    kind: s3credentials
+    name: s3credentials_v1
+  - apiVersion: seaweed.seaweedfs.com/v1
+    filename: seaweed.seaweedfs.com/seaweedrestore_v1.json
+    kind: seaweedrestore
+    name: seaweedrestore_v1
+  - apiVersion: seaweed.seaweedfs.com/v1
+    filename: seaweed.seaweedfs.com/s3identity_v1.json
+    kind: s3identity
+    name: s3identity_v1
+  - apiVersion: seaweed.seaweedfs.com/v1
+    filename: seaweed.seaweedfs.com/seaweedbackup_v1.json
+    kind: seaweedbackup
+    name: seaweedbackup_v1
+  - apiVersion: seaweed.seaweedfs.com/v1
+    filename: seaweed.seaweedfs.com/adminscript_v1.json
+    kind: adminscript
+    name: adminscript_v1
+  - apiVersion: seaweed.seaweedfs.com/v1
+    filename: seaweed.seaweedfs.com/bucket_v1.json
+    kind: bucket
+    name: bucket_v1
+  - apiVersion: seaweed.seaweedfs.com/v1
+    filename: seaweed.seaweedfs.com/s3policy_v1.json
+    kind: s3policy
+    name: s3policy_v1
+  - apiVersion: seaweed.seaweedfs.com/v1
+    filename: seaweed.seaweedfs.com/seaweedcsidriver_v1.json
+    kind: seaweedcsidriver
+    name: seaweedcsidriver_v1
+  - apiVersion: seaweed.seaweedfs.com/v1
+    filename: seaweed.seaweedfs.com/s3policybinding_v1.json
+    kind: s3policybinding
+    name: s3policybinding_v1
+  - apiVersion: seaweed.seaweedfs.com/v1
+    filename: seaweed.seaweedfs.com/bucketlifecyclepolicy_v1.json
+    kind: bucketlifecyclepolicy
+    name: bucketlifecyclepolicy_v1
+  - apiVersion: seaweed.seaweedfs.com/v1
+    filename: seaweed.seaweedfs.com/s3oidcprovider_v1.json
+    kind: s3oidcprovider
+    name: s3oidcprovider_v1
 secret-sync.gke.io:
   - apiVersion: secret-sync.gke.io/v1
     filename: secret-sync.gke.io/secretsync_v1.json
@@ -15340,6 +15776,10 @@ tailscale.com:
     filename: tailscale.com/tailnet_v1alpha1.json
     kind: tailnet
     name: tailnet_v1alpha1
+  - apiVersion: tailscale.com/v1alpha1
+    filename: tailscale.com/peerrelay_v1alpha1.json
+    kind: peerrelay
+    name: peerrelay_v1alpha1
 talos.dev:
   - apiVersion: talos.dev/v1alpha1
     filename: talos.dev/serviceaccount_v1alpha1.json
@@ -15791,6 +16231,15 @@ v1.edp.epam.com:
     filename: v1.edp.epam.com/keycloakrealmgroup_v1.json
     kind: KeycloakRealmGroup
     name: keycloakrealmgroup_v1
+valkey.io:
+  - apiVersion: valkey.io/v1alpha1
+    filename: valkey.io/valkeynode_v1alpha1.json
+    kind: ValkeyNode
+    name: valkeynode_v1alpha1
+  - apiVersion: valkey.io/v1alpha1
+    filename: valkey.io/valkeycluster_v1alpha1.json
+    kind: ValkeyCluster
+    name: valkeycluster_v1alpha1
 vault.banzaicloud.com:
   - apiVersion: vault.banzaicloud.com/v1alpha1
     filename: vault.banzaicloud.com/vault_v1alpha1.json
